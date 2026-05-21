@@ -1,28 +1,127 @@
-
- 
- <?php
+<?php
 
 
-
-$NB_male = [ "Mario Rossi"];
-
-
-$_femaleNB = [ 'Lucia Stigliano'];
+//ALTRO METODO CON IL CONFRONTO- uso foreach
 
 
-$arrMale = [ "Buongiorno Sig. " . $NB_male[0] ];
+// Array semplice con i dati
+$utenti = [
+    ["Davide", "Cariola", "NB"],
+    ["Maik", "Daboe", "M"],
+    ["Lucia", "Scazzatelli", "F"]
+];
 
-$arrFemale = [ "Buongiorno Sig.ra " . $_femaleNB[0]
-];    
+// Ciclo foreach per scorrere l'array
+foreach ($utenti as $persona) {
+    
+    $nome = $persona[0];
+    $cognome = $persona[1];
+    $genere = $persona[2];
+
+    //  Switch per gestire il genere
+    switch ($genere) {
+        case "M":
+            echo "Buongiorno Sig.re " . $nome . " " . $cognome . " " . "\n";
+            break;
+
+        case "F":
+            echo "Buongiorno Sig.ra " . $nome . " " . $cognome . " " . "\n";
+            break;
+
+        default:
+            // Il caso NB o altro va nel default
+            echo "Buongiorno " . $cognome . " " . "\n";
+            break;
+    }
+}
+
+echo "Saluti senza array impostato. Identifico,(M-F) \n\n";
 
 
 
-//array generico dove ho tutti all'int.
 
+//OPPURE USO ciclo for
 
-$arr_generico_complessivo = [
-
-$arrFemale ,
-$arrMale,
+$users = [ ["Davide", "Cariola", "NB"],
+    ["Maik", "Daboe", "M"],
+    ["Lucia", "Scazzatelli", "F"]
 
 ];
+
+for ($i=0; $i < count($users); $i++) {
+    $person=$users[$i];
+    switch($person[2]){
+    case "M": echo "Buongiorno Sig.re " . $person[0] . " " . $person[1] . " \n"; break;
+    case "F": echo "Buongiorno Sig.ra " . $person[0] . " " . $person[1] . " \n"; break;
+    default: echo "Buongiorno " . $person[1] . "\n"; break;
+}
+
+}
+
+
+
+
+
+
+
+//TUTTI
+
+// $users=[
+
+//     ['name' => 'name', 'surname' => 'Cariola', 'gender' => 'NB'],
+//     ['name' => 'Lucia', 'surname' => 'Stigliano', 'gender' => 'F'],
+//     ['name' => 'Maik', 'surname' => 'Daboe', 'gender' => 'M'] 
+// ]; 
+
+
+// for($i = 0 ; $i < count($users); $i++){
+
+// $costante_NB= "";
+//     if($users[$i]['gender'] == 'M'){
+//         $costante_NB = "Sig. ";
+
+//     }else if($users[$i]['gender'] == 'F'){
+    
+//         $costante_NB = "Sig.ra ";
+
+    
+
+//     }else{
+
+//     $costante_NB = "";
+//     }
+//     echo "Buongiorno "  . $costante_NB.$users[$i]['name'] . " " . $users[$i]['surname'] . "\n";
+
+// }
+
+
+
+
+
+
+//STESSO METODO + BREVE CON SOLO IF ELSE; 
+
+// $users=[
+
+//     ['name' => 'name', 'surname' => 'Cariola', 'gender' => 'NB'],
+//     ['name' => 'Lucia', 'surname' => 'Stigliano', 'gender' => 'F'],
+//     ['name' => 'Maik', 'surname' => 'Daboe', 'gender' => 'M'] 
+// ]; 
+
+
+// for($i = 0 ; $i < count($users); $i++){
+
+//     $titolo = "";
+//     $nome = $users[$i]['name'];
+//     $cognome = $users[$i]['surname'];
+//  if($users[$i]['gender'] == 'M'){
+//         $titolo = "Sig. ";
+//     } else if($users[$i]['gender'] == 'F'){
+//         $titolo = "Sig.ra ";
+//     } else if($users[$i]['gender'] == 'NB'){
+        
+//         $nome = ""; 
+//     }
+
+//      echo "Buongiorno " . $titolo . $nome . " " . $cognome . "\n";
+// }

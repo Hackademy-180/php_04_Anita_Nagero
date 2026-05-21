@@ -1,0 +1,22 @@
+Dato un array contenente una serie di array associativi
+ di utenti con nome, cognome e genere, per ogni utente stampare 
+ 
+ “Buongiorno Sig. Nome Cognome” o “Buongiorno Sig.ra Nome Cognome” o 
+ 
+ “Buongiorno Nome Cognome” a seconda del genere
+
+ 
+ //separo a genere e dato ; uso array dedicati per metter ordine a tutto.
+ //arrai associativi;
+
+ 
+ $users = [
+   ['name' => 'Davide', 'surname' => 'Cariola', 'gender' => 'NB'],
+ ];
+
+
+
+
+
+
+
