@@ -59,10 +59,38 @@ for ($i=0; $i < count($users); $i++) {
 }
 
 
+//METODO + "Matematico"
+//DO WHILE
+
+$users=[
+
+    ['name' => 'name', 'surname' => 'Cariola', 'gender' => 'NB'],
+    ['name' => 'Lucia', 'surname' => 'Stigliano', 'gender' => 'F'],
+    ['name' => 'Maik', 'surname' => 'Daboe', 'gender' => 'M'] 
+]; 
 
 
 
+$i = 0; 
+ $totalP = count($users) - 1;
 
+
+do{
+    while($i <= $totalP) {
+        $personAa = $users[$i];
+        if($personAa['gender'] == 'M'){
+
+        echo "Buongiorno Sig. " . $personAa['name'] . " " .$personAa['surname'] . "\n";
+        }else if($personAa['gender'] == 'F'){
+
+        echo "Buongiorno Sig.ra " . $personAa['name'] . " " . $personAa['surname'] . "\n";
+        }else{
+            echo "Buongiorno Gentil' " . $personAa['surname'] . "\n";
+        }
+$i++;
+    }
+
+}while($i < $totalP);
 
 //TUTTI
 
